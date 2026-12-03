@@ -1,0 +1,7 @@
+.env
+.env.local
+.env.*.local
+/frontend-nextjs/node_modules
+/backend-laravel/vendor
+/frontend-nextjs/.next
+/backend-laravel/public/storage
